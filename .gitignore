@@ -1,0 +1,38 @@
+.dotnet-cli/
+.nuget/
+.tools/
+**/bin/
+**/obj/
+**/App_Data/PrivateExpenseDocuments/
+**/App_Data/logs/
+**/secrets.json
+*.user
+*.suo
+
+# Local browser verification data
+.browser-verification/
+
+# Local build and development artifacts
+.build-check/
+.credential-view-build/
+.dotnet-cli/
+.dotnet-home/
+.nuget/
+.tools/
+
+# .NET build output
+**/bin/
+**/obj/
+
+.browser-verification/
+.build-check/
+.credential-view-build/
+.dotnet-cli/
+.dotnet-home/
+.nuget/
+.tools/
+bin/
+obj/
+.vs/
+.env
+*.bak
