@@ -1,0 +1,6 @@
+@Rafeeq.API_HostAddress = http://localhost:5288
+
+GET {{Rafeeq.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

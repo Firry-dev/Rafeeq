@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F2F0E8"><title>Create an account · Rafeeq</title>
+  <link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/features.css"><link rel="stylesheet" href="/css/visual-fixes.css"><link rel="stylesheet" href="/css/management.css"><script defer src="/js/app.js"></script><script defer src="/js/features-i18n.js"></script><script defer src="/js/auth.js"></script>
+</head>
+<body class="compact-page">
+  <header class="site-header"><a class="brand" href="/"><span class="brand-word" data-i18n="brandName">Rafeeq</span></a><div class="header-actions"><button class="quiet-button" type="button" data-language-switch aria-label="Switch language">العربية</button><button class="icon-button" type="button" data-theme-switch aria-label="Switch theme"><span aria-hidden="true" data-theme-icon>☾</span></button></div></header>
+  <section class="register-welcome" aria-label="Rafeeq welcome"><img src="/assets/team-hands-stacked.jpg" alt="Several people stacking hands together in solidarity"><div><p class="eyebrow" data-i18n="welcomeEyebrow">Good grows when we grow it together</p><h2 data-i18n="welcomeTitle">A little help can open a whole new path.</h2><p data-i18n="welcomeDescription">Meet trusted community projects, follow their progress, and see how every contribution is used.</p></div></section>
+  <main class="standalone-card">
+    <a class="back-link" href="/login.html" data-i18n="backToSignIn">← Back to sign in</a>
+    <p class="eyebrow" data-i18n="registerEyebrow">Join the community</p><h1 data-i18n="registerTitle">Create your Rafeeq account</h1>
+    <p class="muted" data-i18n="registerDescription">Choose the account type that matches how you will take part.</p>
+    <form id="register-form" class="form-stack" novalidate>
+      <label class="field-label" for="fullName" data-i18n="nameLabel">Full name</label><input id="fullName" name="fullName" autocomplete="name" required minlength="2">
+      <label class="field-label field-label-spaced" for="registerEmail" data-i18n="emailLabel">Email address</label><input id="registerEmail" name="email" type="email" autocomplete="email" required>
+      <label class="field-label field-label-spaced" for="registerRole" data-i18n="accountType">Account type</label>
+      <select id="registerRole" name="role" required><option value="Donor" data-i18n="donorRole">Donor</option><option value="Organization Manager" data-i18n="orgRole">Organization Manager</option></select>
+      <label class="field-label field-label-spaced" for="registerPassword" data-i18n="passwordLabel">Password</label><input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="12" required>
+      <p class="hint" data-i18n="passwordHint">Use at least 12 characters with upper and lower case, a number, and a symbol.</p>
+      <p class="form-message" id="register-message" role="status" aria-live="polite"></p>
+      <button class="primary-button" type="submit"><span data-i18n="createAccount">Create an account</span><span aria-hidden="true">↗</span></button>
+    </form>
+    <p class="form-switch"><span data-i18n="alreadyAccount">Already have an account?</span> <a href="/login.html" data-i18n="signIn">Sign in</a></p>
+  </main>
+</body>
+</html>

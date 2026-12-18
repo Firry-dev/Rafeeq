@@ -1,0 +1,56 @@
+﻿<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F2F0E8">
+  <title>Rafeeq</title>
+  <link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/features.css"><link rel="stylesheet" href="/css/visual-fixes.css">
+  <script defer src="/js/app.js"></script><script defer src="/js/features-i18n.js"></script>
+  <script defer src="/js/auth.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Rafeeq home">
+      <span class="brand-word" data-i18n="brandName">Rafeeq</span>
+    </a>
+    <div class="header-actions">
+      <button class="quiet-button" type="button" data-language-switch aria-label="Switch language">العربية</button>
+      <button class="icon-button" type="button" data-theme-switch aria-label="Switch theme" title="Switch theme"><span aria-hidden="true" data-theme-icon>☾</span></button>
+    </div>
+  </header>
+
+  <main class="auth-layout">
+    <section class="welcome-panel" aria-labelledby="welcome-title">
+      <div class="welcome-copy">
+        <p class="eyebrow" data-i18n="welcomeEyebrow">Good grows when we grow it together</p>
+        <h1 id="welcome-title" data-i18n="welcomeTitle">A little help can open a whole new path.</h1>
+        <p class="welcome-description" data-i18n="welcomeDescription">Meet trusted community projects, follow their progress, and see how every contribution is used.</p>
+        <div class="welcome-note"><span class="note-dot" aria-hidden="true"></span><span data-i18n="welcomeNote">Care, transparency, and shared purpose.</span></div>
+      </div>
+      <img class="welcome-photo" src="/assets/team-hands-stacked.jpg" alt="Several people stacking hands together in solidarity">
+      <div class="welcome-footer"><span data-i18n="welcomeFooter">Small acts. Lasting impact.</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="form-panel" aria-labelledby="login-title">
+      <div class="form-heading">
+        <p class="eyebrow" data-i18n="loginEyebrow">Welcome back</p>
+        <h2 id="login-title" data-i18n="loginTitle">Sign in to Rafeeq</h2>
+        <p data-i18n="loginDescription">Use your email and password to continue.</p>
+      </div>
+      <form id="login-form" class="form-stack" novalidate>
+        <label class="field-label" for="email" data-i18n="emailLabel">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="username" required placeholder="you@example.com" data-i18n-placeholder="emailPlaceholder">
+        <label class="field-label field-label-spaced" for="password" data-i18n="passwordLabel">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <div class="form-options"><label class="check-label"><input type="checkbox" name="rememberMe"><span data-i18n="rememberMe">Remember me</span></label><a href="/pages/forgot-password.html" data-i18n="forgotPassword">Forgot password?</a></div>
+        <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+        <button class="primary-button" type="submit"><span data-i18n="signIn">Sign in</span><span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-switch"><span data-i18n="noAccount">New to Rafeeq?</span> <a href="/pages/register.html" data-i18n="createAccount">Create an account</a></p>
+      <div class="secure-note"><span aria-hidden="true">✳</span><span data-i18n="secureNote">Your account role is securely assigned to your account.</span></div>
+    </section>
+  </main>
+  <footer class="page-footer"><span data-i18n="footerText">A community of care, built together.</span><span data-i18n="brandName">Rafeeq</span></footer>
+</body>
+</html>
